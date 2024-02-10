@@ -2,11 +2,11 @@
 
 Exporter for the Shelly Plus Plug S
 
-_Not to be confused with the [Shelly Plug S](ShellyPlug.md)_
+_Not to be confused with the [[Shelly Plug S|ShellyPlug]]_
 
 ### Docker
 
-Read the [setup info](Setup.md) if you haven't already 
+Read the [[setup info|Setup]] if you haven't already 
 
 DockerHub: https://hub.docker.com/r/lukassoo/shelly-plus-plug-exporter
 
@@ -24,7 +24,7 @@ ARMv7 32bit:
 
 ## Config
 
-[Common Config info](Config.md)
+[[Common Config info|Config]]
 
 Exporter specific ignores:
 

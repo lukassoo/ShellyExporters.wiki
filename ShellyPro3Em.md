@@ -2,11 +2,11 @@
 
 Exporter for the Shelly Pro 3EM
 
-_Not to be confused with the [Shelly 3EM](Shelly3Em.md)_
+_Not to be confused with the [[Shelly 3EM|Shelly3Em]]_
 
 ### Docker
 
-Read the [setup info](Setup.md) if you haven't already 
+Read the [[setup info|Setup]] if you haven't already 
 
 DockerHub: https://hub.docker.com/r/lukassoo/shelly-pro-3em-exporter  
 
@@ -24,7 +24,7 @@ ARMv7 32bit:
 
 ## Config
 
-[Common Config info](Config.md)
+[[Common Config info|Config]]
 
 Exporter specific ignores:
 

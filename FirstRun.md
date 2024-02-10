@@ -4,7 +4,7 @@ Running an exporter will generate a YAML config file with default values.
 
 Settings usually include target device name, address/url, authentication and the ability to ignore any metric you don't need.
 
-Common configs and their purpose are [here](Config.md)
+Common configs and their purpose are [[here|Config]]
 
 Example default config for a Shelly Plug:
 

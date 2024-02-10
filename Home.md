@@ -13,7 +13,7 @@ Before running any docker run command, you should have a quick look over what is
 
 After running an exporter you will have to configure it.
 
-[[First run info|FirstRun]]
+[[First run info|FirstRun]]  
 [[Config|Config]]
 
 ## Exporters
