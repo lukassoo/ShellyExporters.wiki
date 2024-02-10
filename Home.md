@@ -13,15 +13,16 @@ Before running any docker run command, you should have a quick look over what is
 
 After running an exporter you will have to configure it.
 
-[First run info](FirstRun.md)  
-[Config](Config.md)
+[[First run info|FirstRun]]
+[[Config|Config]]
 
 ## Exporters
 
 The list of exporters that are currently available (It might grow as time goes on and people request and help me make more)
 
-- [Shelly Plug](ShellyPlug.md)
-- [Shelly Plus Plug](ShellyPlusPlug.md)
-- [Shelly 3EM](Shelly3Em.md)
-- [Shelly Pro 3EM](ShellyPro3Em.md)
+
+- [[Shelly Plug|ShellyPlug]]
+- [[Shelly Plus Plug|ShellyPlusPlug]]
+- [[Shelly 3EM|Shelly3Em]]
+- [[Shelly Pro 3EM|ShellyPro3Em]]
 
