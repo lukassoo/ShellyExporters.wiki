@@ -2,7 +2,7 @@
 
 Exporter for the Shelly 3EM
 
-_Not to be confused with the [[Shelly **Pro** 3EM|ShellyPro3Em]]_
+_Not to be confused with the [[Shelly Pro 3EM|ShellyPro3Em]]_
 
 ### Docker
 

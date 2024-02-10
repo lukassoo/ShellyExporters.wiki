@@ -2,7 +2,7 @@
 
 Exporter for the Shelly Plug / Shelly Plug S
 
-_Not to be confused with the [[Shelly **Plus** Plug S|ShellyPlusPlug]]_
+_Not to be confused with the [[Shelly Plus Plug S|ShellyPlusPlug]]_
 
 ### Docker
 
