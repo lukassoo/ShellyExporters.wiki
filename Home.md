@@ -7,7 +7,7 @@ Here is all the documentation about exporters in this repository.
 
 Before running any docker run command, you should have a quick look over what is required and what can be changed
 
-[Setup Info](Setup.md)
+[[Setup Info|Setup]]
 
 ## First run & Config
 
