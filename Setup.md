@@ -10,7 +10,7 @@ Each exporter has its own directory and config file in the example docker run co
 For example:  
 docker run --name ShellyPlugExporter -d -p 9918:9918 -v **/etc/shellyPlugExporter**:/Config lukassoo/shelly-plug-exporter
 
-Requires the directory "**/etc/shellyPlugExporter**" has to exist.  
+Requires the directory "**/etc/shellyPlugExporter**" to exist.  
 You can change the directory to your liking, only the ":/Config" part has to stay - this where the exporter is looking inside the container.
 
 ### Port
@@ -42,4 +42,5 @@ If you have a 32 bit processor -> Go for ARMv7 32 bit
 ### Non-Linux platforms
 
 The default paths assume a Linux file system.  
-If you want to run this on Windows or anywhere else you will have to change the paths to be platform appropriate.
+If you want to run this on Windows or anywhere else you will have to change the paths to be platform appropriate.  
+Exporters are .NET applications so anywhere the .NET Runtime can run they should be able to run on it.
