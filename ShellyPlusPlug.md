@@ -42,4 +42,4 @@ This doesn't seem to be the case with the Gen 2 / Plus version anymore so I will
 Example Grafana dashboard using Prometheus as a data source:
 ![image](images/shellyPlusPlugDashboard.png)
 
-Dashboard link: (Processing, will update once its up)
+Dashboard link: https://grafana.com/grafana/dashboards/20443-shelly-plus-plug/
