@@ -28,14 +28,12 @@ ARMv7 32bit:
 
 Exporter specific ignores:
 
+- ignoreTotalPowerMetric
 - ignorePowerMetric
 - ignoreVoltageMetric
 - ignoreCurrentMetric
 - ignoreTemperatureMetric
 - ignoreRelayStateMetric
-
-Note: The total power metrics are not here yet as I was previously using the non-Plus Plug and it was always resetting the totals when the plug lost power.  
-This doesn't seem to be the case with the Gen 2 / Plus version anymore so I will be adding these metrics.
 
 ## Grafana Dashboard
 

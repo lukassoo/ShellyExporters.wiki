@@ -1,6 +1,7 @@
 ## Config
 
-Configuration files contain settings that allow you to customize how the exporter will work.
+Configuration files contain settings that allow you to customize how the exporter will work.  
+If the exporter gets updates and has more settings added they will be automatically added to the file on startup.
 
 ### Target device
 
@@ -24,7 +25,10 @@ Examples:
 
 ### Authentication / Security
 
-All exporters also include authentication settings:
+All exporters also include authentication settings.
+
+Older (Gen1) devices usually need your username and password since they use basic HTTP auth.
+
 - username
 - password
 
@@ -33,7 +37,10 @@ Make a secure username + password combo for your device to ensure only you and y
        username: SomeUser
        password: VerySecurePassword
 
-You can leave these empty if you are not using authentication but it is highly recommended that you do.
+Newer (Gen2+) devices only need the password since they use [Digest Authentication](https://shelly-api-docs.shelly.cloud/gen2/General/Authentication/).  
+On the first start or with a missing config file the exporter will generate the appropriate config so you don't have to write any additional settings.
+
+You can leave the password and/or username empty if you are not using authentication but it is highly recommended that you do.
 
 If you leave a shelly device without authentication - anyone on the WiFi/LAN network can just type its address in a browser and do whatever they want with it - including setting their own password and locking you out until you factory reset the device.
 
@@ -49,7 +56,7 @@ Each exporter exports different metrics - some have more, some have less.
 All exporters allow you to ignore specific metrics if you don't need them.  
 For example you may not need to know about the state of a unused relay in a power meter.
 
-Ignores a exporter specific and information about them will be in specific exporter sections.
+Ignores are exporter specific and information about them will be in specific exporter sections.
 
 An example from the Shelly Plug:
 
