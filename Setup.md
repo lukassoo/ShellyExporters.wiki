@@ -2,6 +2,13 @@
 
 Before running a docker run command make sure you know what you want
 
+### Memory
+
+Exporters usually start with a low memory consumption around 20-30 MiB, however they grow with time.  
+If you want to limit container resources then currently the recommended minimum amount of memory for each exporter is **200 MiB**.  
+
+Going lower makes it more likely to run out of memory and crash the exporter.
+
 ### Directory
 
 Make sure you have the target directory created.  
