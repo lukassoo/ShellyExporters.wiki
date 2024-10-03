@@ -1,13 +1,23 @@
 ## Config
 
 Configuration files contain settings that allow you to customize how the exporter will work.  
-If the exporter gets updates and has more settings added they will be automatically added to the file on startup.
+If the exporter gets updates and has more settings added they will be automatically added to the file on startup.  
+Configuration files are written in YAML.
+
+### Listen port
+
+In case you want to change the port the exporter application listens on.
+
+       listenPort: <defaultPort>
+
+Every exporter has a different default port.  
+Keep in mind that if you use the default approach of forwarding ports with a "-p \<hostPort\>:\<containerPort\>" that this will affect the container port.
 
 ### Target device
 
-All exporters contain settings for the device they should export from.
+All exporters contain settings for the device they should export from.  
 
-Two fields setup the name and address of the target device:
+Two fields setup the name and address of a target device:
 - name - The name of the device (will be in the exported metrics)
 - url - The URL address or IP of the device
 
@@ -48,6 +58,41 @@ There are ways to scan for devices on the network so it's not even a guessing ga
 
 If you know what you are doing and know how to prevent unauthorized access to the device without needing to setup passwords then you can also leave them empty.
 
+### Logs
+
+Logs are essential when troubleshooting or looking for what went wrong.  
+By default logs are not saved to files to not fill up space unnecessarily and the log level is set to "Information".
+
+These two fields control this behavior:
+
+       logToFile: false
+       logLevel: Information
+
+Possible logLevels:
+- Verbose
+- Debug
+- Information
+- Warning
+- Error
+- Fatal
+
+Setting a given level ignores all the lower levels.  
+The default "Information" level will ignore all Verbose and Debug logs.  
+As time goes on and issues get found and fixed, the amount of Verbose and Debug logs will most likely increase.  
+These levels are usually only useful for debugging and looking for issues when the exporter still works.  
+Warnings and errors are more serious and usually mean something is wrong.  
+
+If you have random issues where the exporter seems to not work properly.  
+It may be a good idea to have a look at the logs and see if there are any errors or warnings that would tell you what the issue is.
+
+If there are none you can try to lower the log level to Debug or even Verbose to see additional information.  
+Keep in mind that the amount of logs can increase significantly when you do that.  
+In case you want to save or share the logs you should enable logging to file.  
+
+If you open an issue and want to share logs.  
+Make sure you don't accidentally leak private information through them.  
+Take a look at it and remove any IP and Authentication information that should not be public.  
+Alternatively paste only parts of logs or send them to me directly through email or other means of private communication.
 
 ### Ignores
 
@@ -65,3 +110,57 @@ An example from the Shelly Plug:
        ignoreRelayStateMetric: true
 
 This config ignores the relay state, leaving only the power and temperature metrics.
+
+
+### Multiple targets
+
+Usually it is recommended to only export a single device from a single exporter.  
+However, it is possible to define multiple target devices if you want to.
+
+Keep in mind that this will increase latency.  
+When Prometheus requests the metrics the exporter will need to request them from all target devices.  
+Currently this process is synchronous - one after the other.  
+
+This means that if the latency to one device is 100ms and 50ms for the second.  
+Prometheus will have to wait ~150ms for a response + latency between the exporter and Prometheus.  
+If this is something you need to work and it cannot be done by using multiple exporters - let me know.  
+Asynchronous requests are possible but there will be downsides and other issues when doing so.  
+Mainly the issue of what happens if one device doesn't respond at all or takes too long.  
+There would need to be logic for handling this situation.  
+Currently there is only one timeout time on all requests and Prometheus also has its own timeout logic.
+
+To target multiple devices you simply have to duplicate a target device.  
+These differ between exporters.
+
+Example single device config for a Shelly Plug:
+
+       logToFile: false
+       logLevel: Information
+       targets:
+       - name: ServerPlug
+        url: 192.168.1.10
+        username: SomeUser
+        password: SomePassword
+        ignorePowerMetric: false
+        ignoreTemperatureMetric: false
+        ignoreRelayStateMetric: true
+
+Example two device config for a Shelly Plug:
+
+       logToFile: false
+       logLevel: Information
+       targets:
+       - name: Plug1
+        url: 192.168.1.10
+        username: SomeUser
+        password: SomePassword
+        ignorePowerMetric: false
+        ignoreTemperatureMetric: false
+        ignoreRelayStateMetric: true
+       - name: Plug2
+        url: 192.168.1.11
+        username: SomeUser
+        password: SomePassword
+        ignorePowerMetric: false
+        ignoreTemperatureMetric: false
+        ignoreRelayStateMetric: true

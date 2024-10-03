@@ -28,9 +28,6 @@ ARMv7 32bit:
 Exporter specific ignores:
 
 - ignoreTotalPowerMetric
-- ignoreTotalPowerReturnedMetric
-- ignorePowerFactor
-- ignoreFrequency
 - ignorePowerMetric
 - ignoreVoltageMetric
 - ignoreCurrentMetric
