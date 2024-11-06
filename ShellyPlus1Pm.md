@@ -1,4 +1,4 @@
-## Shelly Plus Plug Exporter
+## Shelly Plus 1 PM Exporter
 
 Exporter for the Shelly Plus 1 PM
 
@@ -41,5 +41,5 @@ Exporter specific ignores:
 
 ## Grafana Dashboard
 
-I do not own this device and the exporter is tested by someone else.  
-I may get some screen-shots to show eventually.
+I do not own this device and the exporter is tested/used by someone else.  
+Someone might contribute a dashboard in the future.

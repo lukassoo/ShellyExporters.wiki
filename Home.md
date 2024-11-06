@@ -24,5 +24,17 @@ The list of exporters that are currently available (It might grow as time goes o
 - [[Shelly Plug|ShellyPlug]]
 - [[Shelly Plus Plug|ShellyPlusPlug]]
 - [[Shelly Plus 1 PM|ShellyPlus1Pm]]
+- [[Shelly Plus PM Mini|ShellyPlusPmMini]]
 - [[Shelly 3 EM|Shelly3Em]]
 - [[Shelly Pro 3 EM|ShellyPro3Em]]
+
+## Grafana Dashboards
+
+As the amount of exporters grows there are more and more exporters that I myself don't own/use.  
+Because of that I don't have dashboards for them to share/show.
+
+If you have a good dashboard for a device and would like to share it with others - you can open an issue to let me know.  
+A good screenshot with a link to the published dashboard or a file containing the exported dashboard for publishing.
+
+You can look for or publish your own dashboards on the Grafana website:  
+https://grafana.com/grafana/dashboards/
