@@ -34,7 +34,7 @@ Exporter specific ignores:
 - ignoreApparentPower
 - ignorePowerFactor
 
-Note: There are 3 meters on this device and each of them will have these settings so you can configure them individually
+Note: There are 3 meters on this device and each of them will have these settings so you can configure them individually.
 
 ## Grafana Dashboard
 

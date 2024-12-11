@@ -25,6 +25,7 @@ The list of exporters that are currently available (It might grow as time goes o
 - [[Shelly Plus Plug|ShellyPlusPlug]]
 - [[Shelly Plus 1 PM|ShellyPlus1Pm]]
 - [[Shelly Plus PM Mini|ShellyPlusPmMini]]
+- [[Shelly EM|ShellyEm]]
 - [[Shelly 3 EM|Shelly3Em]]
 - [[Shelly Pro 3 EM|ShellyPro3Em]]
 
