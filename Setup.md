@@ -26,9 +26,10 @@ Make sure the port for a given exporter is available.
 The run command includes a part with "-p" in it like this:  
 "-p 9918:9918"  
 This uses the host port 9918 and forwards it to 9918 inside the container where the exporter listens for requests.
-
-Exporters inside the containers always run on a hard-coded port.  
-You can always change the host/first part and use a different port if you are using is for something else or you plan on using multiple instances of a given exporter.
+ 
+You can always change the host/first part and use a different port if you are using is for something else or you plan on using multiple instances of a given exporter.  
+You can also change the listen port the exporter will listen on inside the container in the [[Config|Config]].  
+(Don't forget to change the second part or use an appropriate network in docker)
 
 ### Architecture
 
