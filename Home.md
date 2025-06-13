@@ -20,7 +20,6 @@ After running an exporter you will have to configure it.
 
 The list of exporters that are currently available (It might grow as time goes on and people request and help me make more)
 
-
 - [[Shelly Plug|ShellyPlug]]
 - [[Shelly Plus Plug|ShellyPlusPlug]]
 - [[Shelly Plus 1 PM|ShellyPlus1Pm]]
@@ -28,6 +27,7 @@ The list of exporters that are currently available (It might grow as time goes o
 - [[Shelly EM|ShellyEm]]
 - [[Shelly 3 EM|Shelly3Em]]
 - [[Shelly Pro 3 EM|ShellyPro3Em]]
+- [[Shelly Pro EM|ShellyProEm]]
 
 ## Grafana Dashboards
 

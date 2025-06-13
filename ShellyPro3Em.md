@@ -36,6 +36,20 @@ Exporter specific ignores:
 
 Note: There are 3 meters on this device and each of them will have these settings so you can configure them individually.
 
+Additionally there are total power stats that can be ignored:
+
+- ignoreTotalCurrent
+- ignoreTotalActivePower
+- ignoreTotalApparentPower
+- ignoreTotalActiveEnergy
+- ignoreTotalActiveReturnedEnergy
+- ignoreTotalActiveEnergyPhase1
+- ignoreTotalActiveEnergyPhase2
+- ignoreTotalActiveEnergyPhase3
+- ignoreTotalActiveReturnedEnergyPhase1
+- ignoreTotalActiveReturnedEnergyPhase2
+- ignoreTotalActiveReturnedEnergyPhase3
+
 ## Grafana Dashboard
 
 Example Grafana dashboard using Prometheus as a data source:
