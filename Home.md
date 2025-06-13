@@ -39,3 +39,9 @@ A good screenshot with a link to the published dashboard or a file containing th
 
 You can look for or publish your own dashboards on the Grafana website:  
 https://grafana.com/grafana/dashboards/
+
+## Support
+
+If you find the exporters useful, and wish to thank me for creating and maintaining the repository.  
+
+The sponsorship option is now enabled.  
