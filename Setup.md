@@ -24,7 +24,9 @@ You can change the directory to your liking, only the ":/Config" part has to sta
 
 Make sure the port for a given exporter is available.  
 The run command includes a part with "-p" in it like this:  
-"-p 9918:9918"  
+
+    -p 9918:9918"  
+
 This uses the host port 9918 and forwards it to 9918 inside the container where the exporter listens for requests.
  
 You can always change the host/first part and use a different port if you are using is for something else or you plan on using multiple instances of a given exporter.  
