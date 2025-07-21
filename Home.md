@@ -28,6 +28,7 @@ The list of exporters that are currently available (It might grow as time goes o
 - [[Shelly 3 EM|Shelly3Em]]
 - [[Shelly Pro 3 EM|ShellyPro3Em]]
 - [[Shelly Pro EM|ShellyProEm]]
+- [[Shelly Pro 4PM|ShellyPro4Pm]]
 
 ## Grafana Dashboards
 
