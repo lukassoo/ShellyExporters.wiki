@@ -164,3 +164,24 @@ Example two device config for a Shelly Plug:
         ignorePowerMetric: false
         ignoreTemperatureMetric: false
         ignoreRelayStateMetric: true
+
+### Use old/incorrect metric names
+
+Since version 1.5.0 this is a new setting that defaults to `true` on existing installations:  
+(To prevent breaking existing dashboards)
+
+       useOldIncorrectMetricNames: true
+
+New installations default to `false` and use new/correct metric names with labels.  
+You can manually set it to `false` and update your existing dashboards if you want to.
+
+The difference is in the exported metrics.  
+Old:
+
+       shellyPro3Em_serverRoom_1_current 0.541
+
+New:
+
+       shelly_current_amps{targetName="serverRoom",deviceModel="Pro3Em",phase="1"} 0.541
+
+The new approach with labels allows for much easier filtering/querying across multiple devices.

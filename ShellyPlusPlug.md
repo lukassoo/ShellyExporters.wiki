@@ -39,5 +39,3 @@ Exporter specific ignores:
 
 Example Grafana dashboard using Prometheus as a data source:
 ![image](images/shellyPlusPlugDashboard.png)
-
-Dashboard link: https://grafana.com/grafana/dashboards/20443-shelly-plus-plug/

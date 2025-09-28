@@ -38,8 +38,3 @@ Exporter specific ignores:
 
 Note: There are 4 channels on this device and each of them will use these settings.  
 If you need support for ignoring individual metrics per-channel - open an issue.
-
-## Grafana Dashboard
-
-I do not own this device and the exporter is tested/used by someone else.  
-Someone might contribute a dashboard in the future.

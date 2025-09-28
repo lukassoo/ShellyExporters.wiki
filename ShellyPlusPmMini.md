@@ -34,9 +34,3 @@ Exporter specific ignores:
 - ignoreInputPercent
 - ignoreInputCountTotal
 - ignoreInputFrequency
-
-
-## Grafana Dashboard
-
-I do not own this device and the exporter is tested/used by someone else.  
-Someone might contribute a dashboard in the future.

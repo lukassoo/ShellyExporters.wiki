@@ -54,5 +54,3 @@ Additionally there are total power stats that can be ignored:
 
 Example Grafana dashboard using Prometheus as a data source:
 ![image](images/shellyPro3EmDashboard.png)
-
-Dashboard link: https://grafana.com/grafana/dashboards/20444-shelly-pro-3-em/

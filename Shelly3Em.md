@@ -41,5 +41,3 @@ Note: There are 3 meters on this device and each of them will have these setting
 
 Example Grafana dashboard using Prometheus as a data source:
 ![image](images/shelly3EmDashboard.png)
-
-Dashboard link: https://grafana.com/grafana/dashboards/19500-solar-power/

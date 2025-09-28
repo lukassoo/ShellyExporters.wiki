@@ -42,5 +42,3 @@ If someone actually has a good use case for the total power - let me know, I wil
 
 Example Grafana dashboard using Prometheus as a data source:
 ![image](images/shellyPlugDashboard.png)
-
-Dashboard link: https://grafana.com/grafana/dashboards/19506-power-usage/
