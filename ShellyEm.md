@@ -35,8 +35,3 @@ Exporter specific config:
 - computeCurrent - true by default, calculates the current from power and voltage since the device doesn't provide a current metric.
 
 Note: There are 2 meters on this device and each of them will have these settings so you can configure them individually.
-
-## Grafana Dashboard
-
-I do not own this device and the exporter is tested/used by someone else.  
-Someone might contribute a dashboard in the future.

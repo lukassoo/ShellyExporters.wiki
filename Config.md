@@ -184,4 +184,4 @@ New:
 
        shelly_current_amps{targetName="serverRoom",deviceModel="Pro3Em",phase="1"} 0.541
 
-The new approach with labels allows for much easier filtering/querying across multiple devices.
+The new approach with labels is the correct way to do it and allows for much easier filtering/querying across multiple devices.
