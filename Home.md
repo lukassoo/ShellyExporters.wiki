@@ -29,14 +29,9 @@ The list of exporters that are currently available (It might grow as time goes o
 - [[Shelly Pro 3 EM|ShellyPro3Em]]
 - [[Shelly Pro EM|ShellyProEm]]
 - [[Shelly Pro 4PM|ShellyPro4Pm]]
+- [[Shelly H&T|ShellyHt]]
 
 ## Grafana Dashboards
-
-As the number of exporters grows, there are more and more exporters that I don't use or own the device for.  
-Because of that, I don't have dashboards for them to share.
-
-If you have a good dashboard for a device and would like to share it with others - you can open an issue to let me know.  
-A good screenshot with a link to the published dashboard or a file containing the exported dashboard for publishing.
 
 You can look for or publish your own dashboards on the Grafana website:  
 https://grafana.com/grafana/dashboards/

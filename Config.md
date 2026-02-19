@@ -15,7 +15,7 @@ Keep in mind that if you use the default approach of forwarding ports with a "-p
 
 ### Target device
 
-All exporters contain settings for the device they should export from.  
+Most exporters contain settings for the device they should export from.  
 
 Two fields setup the name and address of a target device:
 - name - The name of the device (will be in the exported metrics)
@@ -35,7 +35,7 @@ Examples:
 
 ### Authentication / Security
 
-All exporters also include authentication settings.
+Exporters also include authentication settings.
 
 Older (Gen1) devices usually need your username and password since they use basic HTTP auth.
 
