@@ -31,12 +31,9 @@ Exporter specific ignores:
 - ignorePowerMetric
 - ignoreTemperatureMetric
 - ignoreRelayStateMetric
+- ignoreTotalEnergyMetric:
 
 (Note: The Temperature is only available in the Shelly Plug **S**)
-
-I left out the total power since it resets every time the device restarts so there is not much use of it.  
-You are far better off using the current power metric and just calculating the total power used.  
-If someone actually has a good use case for the total power - let me know, I will add it.
 
 ## Grafana Dashboard
 
