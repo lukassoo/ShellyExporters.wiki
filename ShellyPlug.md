@@ -31,7 +31,7 @@ Exporter specific ignores:
 - ignorePowerMetric
 - ignoreTemperatureMetric
 - ignoreRelayStateMetric
-- ignoreTotalEnergyMetric:
+- ignoreTotalEnergyMetric
 
 (Note: The Temperature is only available in the Shelly Plug **S**)
 
